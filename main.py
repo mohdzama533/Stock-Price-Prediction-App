@@ -6,7 +6,7 @@ from tensorflow.keras.models import load_model
 
 st.write("Hello, welcome to my Streamlit app! lets try predict stocks")
 # load the LSTM model and scaler 
-model = load_model("lstm_model.keras")
+model = load_model("LSTM_model.keras")
 scaler = joblib.load("LSTM_scaler.pkl")
 
 # take the input from the user 
